@@ -1,0 +1,76 @@
+.dashboard-container {
+  display: flex;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-content {
+  padding: 2rem;
+}
+
+.hero-banner {
+  background: #0f172a;
+  color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+}
+
+.btn-analytics {
+  background: #10b981;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  margin-top: 1rem;
+  border: none;
+  cursor: pointer;
+}
+
+.stats-grid {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.stat-box {
+  flex: 1;
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  text-align: center;
+}
+
+.detections-overview {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+}
+
+.chart-mock {
+  margin: 1rem 0;
+  height: 120px;
+  background: #f1f5f9;
+  border-radius: 8px;
+  text-align: center;
+  line-height: 120px;
+  color: #888;
+}
+
+.summary {
+  display: flex;
+  gap: 1rem;
+}
+
+.circle-box {
+  flex: 1;
+  background: #10b981;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+  border-radius: 10px;
+}

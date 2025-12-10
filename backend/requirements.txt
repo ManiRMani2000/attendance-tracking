@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+opencv-python
+ultralytics
+python-multipart
+aiofiles
+python-dotenv
+Jinja2
+email-validator

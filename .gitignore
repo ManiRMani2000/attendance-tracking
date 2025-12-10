@@ -1,0 +1,42 @@
+###########################
+# Backend Python
+###########################
+backend/venv/
+backend/__pycache__/
+backend/**/*.pyc
+__pycache__/
+*.pyc
+
+###########################
+# Environment files
+###########################
+*.env
+backend/.env
+
+###########################
+# Frontend (React)
+###########################
+frontend/node_modules/
+node_modules/
+frontend/build/
+frontend/dist/
+
+###########################
+# IDE & OS files
+###########################
+.DS_Store
+.vscode/
+.idea/
+
+###########################
+# Logs & temp files
+###########################
+*.log
+backend/temp/
+
+###########################
+# Media files (optional)
+###########################
+*.mp4
+*.avi
+*.mov

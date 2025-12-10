@@ -1,0 +1,40 @@
+.layout {
+  display: flex;
+}
+
+.main-content {
+  flex: 1;
+  padding: 2rem;
+  background-color: #f5f6fa;
+}
+
+.tracking-table {
+  margin-top: 2rem;
+  background-color: white;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.tracking-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tracking-table th,
+.tracking-table td {
+  text-align: left;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+}
+
+.tracking-table th {
+  background-color: #f1f5f9;
+  font-weight: 600;
+}
+
+.tracking-table td img {
+  width: 40px;
+  border-radius: 4px;
+}

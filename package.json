@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "react-image-annotate": "^1.8.0",
+    "react-router-dom": "^7.6.3"
+  }
+}

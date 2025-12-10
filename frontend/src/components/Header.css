@@ -1,0 +1,26 @@
+.header {
+  height: 60px;
+  background: white;
+  border-bottom: 1px solid #eee;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items:flex-end;
+}
+
+.header-right button {
+  background: none;
+  border: none;
+  margin-left: 10px;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.dot {
+  background: red;
+  color: white;
+  padding: 0 6px;
+  font-size: 0.7rem;
+  border-radius: 999px;
+  margin-left: 4px;
+}

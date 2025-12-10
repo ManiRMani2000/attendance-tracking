@@ -1,0 +1,131 @@
+.sidebar {
+  width: 240px;
+  background: #fff;
+  height: 100vh;
+  padding: 1.5rem;
+  border-right: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.logo img {
+  width: 40px;
+  margin-bottom: 2rem;
+}
+
+.nav-links a {
+  display: block;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background: #e2f7ee;
+  color: #007f56;
+}
+
+.support span {
+  background: #fee2e2;
+  color: red;
+  padding: 2px 6px;
+  font-size: 0.75rem;
+  margin-left: 5px;
+  border-radius: 8px;
+}
+
+.profile {
+  margin-top: auto;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding-top: 2rem;
+}
+
+.avatar {
+  background: #10b981;
+  color: white;
+  border-radius: 999px;
+  font-weight: bold;
+  width: 40px;
+  height: 40px;
+  text-align: center;
+  line-height: 40px;
+  position: relative;
+}
+
+.paid {
+  position: absolute;
+  top: -5px;
+  right: -10px;
+  background: #22c55e;
+  font-size: 0.65rem;
+  padding: 1px 4px;
+  border-radius: 8px;
+  color: white;
+  margin-left: -20px;
+  margin-top: -30px;
+}
+.camerakart-submenu {
+  padding-left: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-top: 0.5rem;
+}
+
+.submenu-link {
+  font-size: 0.9rem;
+  color: #4b5563;
+  text-decoration: none;
+}
+
+.submenu-link:hover {
+  color: #111827;
+}
+.camerakart-toggle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  padding: 0.75rem 1rem;
+  font-weight: 500;
+  color: #1f2937;
+  border-radius: 0.5rem;
+}
+
+.camerakart-toggle:hover {
+  background-color: #f3f4f6;
+}
+
+.arrow {
+  font-size: 0.75rem;
+  margin-left: 0.5rem;
+  color: #6b7280;
+}
+
+.camerakart-submenu {
+  padding-left: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-top: 0.5rem;
+}
+
+.submenu-link {
+  font-size: 0.9rem;
+  color: #4b5563;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+}
+
+.submenu-link:hover {
+  background-color: #e5e7eb;
+  color: #111827;
+}
